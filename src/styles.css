@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom minimal styling for project look */
+body { @apply bg-slate-50 }
+.container { max-width: 1100px }
